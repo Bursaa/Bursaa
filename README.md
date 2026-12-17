@@ -102,7 +102,7 @@ See my repositories below for implementations and experiments.
 ### AGH University of Science and Technology, Kraków
 
 **M.Sc. Technical Physics**
-*Completed coursework · Master's thesis defense pending*
+*Specialization: Computational Physics*
 
 **B.Sc. Technical Physics**
 *Specialization: Particle Interaction & Detection / Computational Physics*
